@@ -11,3 +11,4 @@ A pixel-art soil moisture monitor born from a 2 AM doomscroll: because instead o
 - male to male jumper wire
 - micro usb cable 
 
+# flashing firmware on pico
